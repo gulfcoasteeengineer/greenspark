@@ -3,5 +3,5 @@ Allow: /
 Disallow: /search/
 Disallow: /ar/search/
 
-Host: https://www.greenspark.in
-Sitemap: https://www.greenspark.in/sitemap.xml
+Host: https://greenspark.in
+Sitemap: https://greenspark.in/sitemap.xml
